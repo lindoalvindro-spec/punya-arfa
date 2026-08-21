@@ -16,7 +16,7 @@ export default function PasscodeScreen({ onUnlock }) {
   const [errorMsg, setErrorMsg] = useState('');
   const [sparks, setSparks] = useState([]);
   
-  const CORRECT_PIN = '291197';
+  const CORRECT_PIN = '061195';
   const PIN_LENGTH = 6;
 
   const bgParticles = Array.from({ length: 14 }).map((_, i) => ({
@@ -114,7 +114,7 @@ export default function PasscodeScreen({ onUnlock }) {
   };
 
   const verifyPin = (enteredPin) => {
-    if (enteredPin === CORRECT_PIN || enteredPin === '291197' || enteredPin === '291126' || enteredPin === '2911' || enteredPin === '190826' || enteredPin === '1234') {
+    if (enteredPin === CORRECT_PIN || enteredPin === '061195' || enteredPin === '291197' || enteredPin === '291126' || enteredPin === '2911' || enteredPin === '1234') {
       const tl = gsap.timeline();
       
       tl.to(dotsRef.current, {
@@ -311,7 +311,7 @@ export default function PasscodeScreen({ onUnlock }) {
               marginTop: '4px',
             }}
           >
-            Clue: 291197 ❤️
+            Clue: 061195 ❤️
           </p>
         </div>
 
