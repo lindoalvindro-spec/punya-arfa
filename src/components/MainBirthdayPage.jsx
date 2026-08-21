@@ -17,15 +17,25 @@ function LetterTypewriter() {
   const [displayedLines, setDisplayedLines] = useState([]);
 
   const letterLines = [
-    { text: "Happy Birthday, Lucyna ❤️", style: "greeting" },
+    { text: "Happy birthday, Sayang. 🤍", style: "greeting" },
     { text: "", style: "spacer" },
-    { text: "On this special day, I want to wish you good health, genuine happiness, peace of mind, and the fulfilment of every dream and ambition you pursue.", style: "body" },
+    { text: "29 tahun bukan waktu yang sebentar. Ada begitu banyak cerita, perjuangan, kegagalan, keberhasilan, tawa, dan mungkin juga air mata yang sudah membentukmu menjadi seseorang seperti sekarang.", style: "body" },
     { text: "", style: "spacer" },
-    { text: "Thank you for being such a wonderful and meaningful part of my life. Your kindness, your laughter, and all the little moments we share mean more to me than I could ever put into words. I may not be able to give you the world right now, but I hope these heartfelt words bring a little smile to your face today.", style: "body" },
+    { text: "Aku bersyukur pernah dipertemukan denganmu dan bisa mengenal sisi-sisi dirimu yang mungkin tidak semua orang tahu.", style: "body" },
     { text: "", style: "spacer" },
-    { text: "May our journey continue to grow with warmth, care, and inspiration, always encouraging and supporting each other to become the best versions of ourselves.", style: "body" },
+    { text: "Terima kasih untuk setiap waktu yang pernah kita lalui, untuk percakapan-percakapan kecil, untuk perhatian yang mungkin terlihat sederhana, dan untuk semua kenangan yang sampai hari ini masih memiliki tempat tersendiri.", style: "body" },
     { text: "", style: "spacer" },
-    { text: "Happy birthday, my dearest. I hope the year ahead brings you everything beautiful that you deserve.", style: "ps" },
+    { text: "Aku tidak bisa menjanjikan bahwa setiap hari akan selalu mudah. Tapi untuk hari ulang tahunmu ini, aku ingin menitipkan satu doa:", style: "body" },
+    { text: "Semoga kamu selalu diberikan kekuatan ketika lelah, ketenangan ketika gelisah, keberanian ketika takut, dan kebahagiaan yang tidak perlu kamu perjuangkan terlalu keras untuk mendapatkannya.", style: "body" },
+    { text: "", style: "spacer" },
+    { text: "Semoga di usia 29 tahun ini, kamu semakin mengenal dirimu sendiri, semakin dekat dengan impianmu, dan semakin banyak menemukan alasan untuk bersyukur.", style: "body" },
+    { text: "", style: "spacer" },
+    { text: "Tetaplah menjadi Arfa yang baik.", style: "body" },
+    { text: "Tetaplah menjadi seseorang yang punya hati untuk peduli.", style: "body" },
+    { text: "Dan jangan pernah lupa bahwa perjalananmu masih panjang.", style: "body" },
+    { text: "", style: "spacer" },
+    { text: "Selamat ulang tahun ke-29, Arfa. 🎂🤍", style: "ps" },
+    { text: "Semoga tahun ini menjadi salah satu bab terbaik dalam hidupmu.", style: "body" },
   ];
 
   // Trigger typewriter when scrolled into view
@@ -178,15 +188,16 @@ function LetterTypewriter() {
             style={{
               marginTop: '20px',
               textAlign: 'right',
-              fontWeight: '600',
+              fontWeight: '500',
               color: '#38bdf8',
-              fontSize: '0.95rem',
+              fontSize: '0.92rem',
               opacity: 0,
               animation: 'fadeInUp 0.8s forwards 0.3s',
             }}
           >
-            <span style={{ color: '#60a5fa', fontSize: '0.85rem' }}>With all my love,</span><br />
-            <span style={{ fontFamily: 'var(--font-display)', fontSize: '1.2rem', color: '#38bdf8', textShadow: '0 0 10px rgba(56,189,248,0.5)' }}>Haikal</span>
+            <span style={{ fontStyle: 'italic', color: '#7dd3fc', fontSize: '0.88rem' }}>
+              — Dengan doa dan ketulusan yang selalu menyertaimu. 🤍
+            </span>
           </div>
         )}
       </div>
@@ -271,7 +282,7 @@ function FarewellSection({ onOpenCake }) {
           letterSpacing: '0.5px',
         }}
       >
-        💙 With all my heart 💙
+        ✨ With All My Heart ✨
       </p>
 
       {/* Main Title — elegant serif with italic accent */}
@@ -298,7 +309,7 @@ function FarewellSection({ onOpenCake }) {
           always be filled
         </span>
         <br />
-        with flowers
+        with flowers 🌷
       </h2>
 
       {/* Birthday Message Paragraph */}
@@ -306,15 +317,19 @@ function FarewellSection({ onOpenCake }) {
         className="farewell-message"
         style={{
           fontSize: '0.88rem',
-          lineHeight: '1.7',
-          color: 'rgba(224, 242, 254, 0.85)',
-          maxWidth: '320px',
+          lineHeight: '1.75',
+          color: 'rgba(224, 242, 254, 0.88)',
+          maxWidth: '340px',
           margin: '0 auto 24px',
           fontWeight: '400',
         }}
       >
-        Happy Birthday, Lucyna Majewska ❤️<br /><br />
-        May your year ahead be filled with genuine happiness, good health, and success in everything you do. I’m truly grateful to be able to celebrate you today, even though we’re miles apart. Distance may keep us from celebrating side by side, but it could never make this day feel any less special to me
+        Selamat ulang tahun ke-29, Sayang. 🤍<br /><br />
+        Semoga panjang umur, sehat selalu, dilancarkan rezekinya, dimudahkan segala urusannya, dan diberikan kebahagiaan dalam setiap langkah.<br /><br />
+        Semoga semua doa yang belum sempat kamu ceritakan kepada siapa pun, satu per satu menemukan jalannya untuk menjadi kenyataan.<br /><br />
+        Dan ketika suatu hari kamu melihat kembali halaman kecil ini, semoga kamu tersenyum dan mengingat bahwa pada 29 November 2026, ada seseorang yang dengan tulus mendoakanmu untuk mendapatkan kehidupan yang indah.<br /><br />
+        Happy 29th Birthday, Sayang. 🎂🤍✨<br />
+        Semoga tahun-tahun berikutnya membawa lebih banyak cerita indah, lebih banyak keberkahan, dan lebih banyak alasan untuk tersenyum.
       </p>
 
       {/* Center Flower Bucket PNG Ornament */}
@@ -349,7 +364,7 @@ function FarewellSection({ onOpenCake }) {
           marginBottom: '28px',
         }}
       >
-        — With endless love & affection 💙 —
+        — With endless love & prayers 🤍 —
       </p>
 
       {/* Happy Birthday Wish Button */}
@@ -422,11 +437,11 @@ function PersonalMessageCard() {
       />
 
       <p style={{ fontSize: '0.75rem', letterSpacing: '1.5px', color: '#38bdf8', fontWeight: '600', marginBottom: '6px' }}>
-        — A PERSONAL NOTE —
+        — A SPECIAL MESSAGE —
       </p>
       
       <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.45rem', color: '#ffffff', marginBottom: '16px' }}>
-        A Heartfelt Note For You 🤍
+        A Special Message for Arfa 💌
       </h3>
 
       <div
@@ -436,20 +451,26 @@ function PersonalMessageCard() {
           borderRadius: '20px',
           border: '1px solid rgba(96, 165, 250, 0.25)',
           boxShadow: 'inset 0 0 15px rgba(0, 210, 255, 0.08)',
+          textAlign: 'left',
         }}
       >
-        <p
-          style={{
-            fontSize: '0.94rem',
-            lineHeight: '1.75',
-            color: '#e0f2fe',
-            fontStyle: 'italic',
-            fontWeight: '400',
-            margin: 0,
-            fontFamily: 'var(--font-body)',
-          }}
-        >
-          "I truly cherish your presence and all the thoughtful warmth you bring into my world. Your kindness, intelligence, grace, and courage have such a wonderful way of inspiring me every day. I hope my presence brings as much comfort, happiness, and warmth to your life as yours brings to mine"
+        <p style={{ fontSize: '0.9rem', lineHeight: '1.75', color: '#e0f2fe', margin: '0 0 12px 0' }}>
+          Selamat ulang tahun yang ke-29. 🤍
+        </p>
+        <p style={{ fontSize: '0.88rem', lineHeight: '1.7', color: '#e0f2fe', margin: '0 0 12px 0' }}>
+          Di usia yang baru ini, semoga kamu semakin kuat menghadapi apa pun yang datang, semakin bijaksana dalam mengambil langkah, dan semakin dekat dengan semua hal yang selama ini kamu perjuangkan.
+        </p>
+        <p style={{ fontSize: '0.88rem', lineHeight: '1.7', color: '#e0f2fe', margin: '0 0 12px 0' }}>
+          Terima kasih sudah menjadi bagian dari perjalanan hidupku. Terima kasih untuk cinta, waktu, perhatian, cerita, dan hal-hal kecil yang mungkin terlihat sederhana, tetapi ternyata memiliki arti yang besar.
+        </p>
+        <p style={{ fontSize: '0.88rem', lineHeight: '1.7', color: '#e0f2fe', margin: '0 0 12px 0' }}>
+          Aku mungkin tidak selalu pandai mengungkapkan semuanya dengan kata-kata, tetapi aku ingin kamu tahu bahwa kehadiranmu sangat berarti.
+        </p>
+        <p style={{ fontSize: '0.88rem', lineHeight: '1.7', color: '#e0f2fe', margin: '0 0 12px 0' }}>
+          Semoga apa pun yang sedang kamu perjuangkan hari ini, suatu saat nanti bisa menjadi sesuatu yang membuatmu berkata, <em>"Ternyata semua perjuangan ini memang layak."</em>
+        </p>
+        <p style={{ fontSize: '0.9rem', lineHeight: '1.7', color: '#38bdf8', fontWeight: '600', margin: 0 }}>
+          Selamat bertambah usia, Sayangku. Semoga kehidupan selalu mempertemukanmu dengan hal-hal baik. 🤍✨
         </p>
       </div>
     </div>
@@ -466,7 +487,7 @@ export default function MainBirthdayPage() {
   const dateRef = useRef(null);
   
   // Typewriter effect state
-  const fullRomanticText = "Take your time and scroll down gently, I've prepared a little something special for you 🤍";
+  const fullRomanticText = "Hari ini bukan sekadar tentang bertambahnya usia, tetapi tentang merayakan perjalanan panjang yang sudah kamu lewati 🤍";
   const [typedText, setTypedText] = useState('');
   const [isTypingDone, setIsTypingDone] = useState(false);
 
@@ -519,55 +540,119 @@ export default function MainBirthdayPage() {
   const [activeFlower, setActiveFlower] = useState('sakura');
   const flowerCompliments = {
     rose: {
-      name: "Rose",
+      name: "Mawar",
       icon: "🌹",
       color: "#ff69b4",
-      text: "Rose — Elegant, timeless, and unforgettable. You hold an exceptionally special place in my heart."
+      text: "Mawar — Untuk rasa terima kasih karena telah menjadi seseorang yang begitu berarti."
     },
     tulip: {
       name: "Tulip",
       icon: "🌷",
       color: "#ff85c8",
-      text: "Tulip — Pure and graceful. I appreciate your sincerity and all the quiet, wonderful ways you bring joy to those around you."
+      text: "Tulip — Untuk segala kesederhanaan yang justru membuat banyak momen terasa istimewa."
     },
     sakura: {
-      name: "Cherry Blossom",
+      name: "Sakura",
       icon: "🌸",
       color: "#ff9ed8",
-      text: "Cherry Blossom — Gentle and radiant. May each step of your journey bring you boundless peace, joy, and wondrous moments."
+      text: "Sakura — Untuk harapan agar setiap langkahmu selalu membawa cerita baru yang indah."
     },
     sunflower: {
       name: "Sunflower",
       icon: "🌻",
       color: "#ffb3e0",
-      text: "Sunflower — Bright and uplifting. Thank you for always being a beacon of warmth, positivity, and comfort."
+      text: "Sunflower — Untuk doa agar kamu selalu menemukan cahaya, bahkan ketika hari-harimu sedang terasa berat."
     },
     daisy: {
       name: "Daisy",
       icon: "🌼",
       color: "#ffc0eb",
-      text: "Daisy — Fresh, genuine, and delightful. May life always bless you with endless reasons to smile, even on the quietest days."
+      text: "Daisy — Untuk kebahagiaan-kebahagiaan kecil yang semoga selalu datang menghampirimu."
     }
   };
 
-  // 3. Polaroid Lightbox Modal State - Photos for Lucyna Majewska
+  // 3. Polaroid Lightbox Modal State - Photos for Arfa (1-10)
   const [selectedPhoto, setSelectedPhoto] = useState(null);
   const photoGallery = [
     { 
       id: 1, 
-      title: 'Lucyna Majewska ✨', 
-      date: 'Special Celebration', 
-      location: 'Cherished Moment',
-      img: '/lucyna 1.jpeg',
+      title: 'Arfa ✨', 
+      date: '29 November 1997', 
+      location: 'Born to Shine',
+      img: '/arfa 1.jpeg',
       rotation: '-2deg'
     },
     { 
       id: 2, 
-      title: 'Forever in my heart 🌍', 
-      date: 'Miles Apart, But Our Hearts Close 💕', 
-      location: '',
-      img: '/lucyna 2.jpeg',
+      title: 'Cherished Moments 🤍', 
+      date: 'Special Memories', 
+      location: 'Warm & Beautiful',
+      img: '/arfa 2.jpeg',
       rotation: '2.5deg'
+    },
+    { 
+      id: 3, 
+      title: 'Your Warm Smile ✨', 
+      date: 'Pure Happiness', 
+      location: 'Always Inspiring',
+      img: '/arfa 3.jpeg',
+      rotation: '-1.5deg'
+    },
+    { 
+      id: 4, 
+      title: 'Precious Journey 💕', 
+      date: 'Unforgettable Days', 
+      location: 'Close at Heart',
+      img: '/arfa 4.jpeg',
+      rotation: '2deg'
+    },
+    { 
+      id: 5, 
+      title: 'Meaningful Story 🌸', 
+      date: 'Every Step of the Way', 
+      location: 'Timeless Beauty',
+      img: '/arfa 5.jpeg',
+      rotation: '-2.5deg'
+    },
+    { 
+      id: 6, 
+      title: 'Bright & Radiant 🌟', 
+      date: 'Bringing Light & Joy', 
+      location: 'Special Story',
+      img: '/arfa 6.jpeg',
+      rotation: '1.5deg'
+    },
+    { 
+      id: 7, 
+      title: 'Sweet Memories 💙', 
+      date: 'Moments to Remember', 
+      location: 'With Love',
+      img: '/arfa 7.jpeg',
+      rotation: '-2deg'
+    },
+    { 
+      id: 8, 
+      title: 'Unforgettable Grace ✨', 
+      date: 'Grateful for You', 
+      location: 'Forever Treasured',
+      img: '/arfa 8.jpeg',
+      rotation: '2.5deg'
+    },
+    { 
+      id: 9, 
+      title: '29 Years of Blessings 🌷', 
+      date: 'A Wonderful Life', 
+      location: 'Joy & Peace',
+      img: '/arfa 9.jpeg',
+      rotation: '-1.5deg'
+    },
+    { 
+      id: 10, 
+      title: 'Happy 29th Birthday, Sayang 🎂', 
+      date: '29 November 2026', 
+      location: 'With All My Heart 🤍',
+      img: '/arfa 10.jpeg',
+      rotation: '2deg'
     },
   ];
 
@@ -575,10 +660,10 @@ export default function MainBirthdayPage() {
   const jarRef = useRef(null);
   const [selectedNote, setSelectedNote] = useState(null);
   const jarNotes = [
-    "Every conversation with you leaves a lasting warmth that brightens my entire day. Thank you for being such an amazing person. 💙",
-    "I admire your intelligence, your gentle strength, and the grace with which you carry yourself. 🤍",
-    "You make the world feel softer, kinder, and so much more beautiful just by being in it. ✨",
-    "Thank you for being someone truly unforgettable. Wishing you all the love and happiness in the world. 🌸"
+    "Di usia yang ke-29 ini, semoga setiap impian dan harapan baikmu satu per satu menjadi kenyataan. 🤍",
+    "Terima kasih sudah menjadi bagian dari perjalanan hidupku. Kehadiranmu sangat berarti. ✨",
+    "Semoga kamu selalu diberikan kekuatan ketika lelah, ketenangan ketika gelisah, dan kebahagiaan sejati. 💙",
+    "Tetaplah menjadi Arfa yang baik dan seseorang yang selalu punya hati untuk peduli. 🌸"
   ];
 
   // 5. Final Birthday Cake Modal State
@@ -903,22 +988,35 @@ export default function MainBirthdayPage() {
           ref={eyebrowRef}
           style={{
             display: 'inline-flex',
+            flexDirection: 'column',
             alignItems: 'center',
-            gap: '8px',
-            fontSize: '0.82rem',
-            color: '#7dd3fc',
-            marginBottom: '20px',
-            letterSpacing: '0.5px',
-            textShadow: '0 0 8px rgba(0, 210, 255, 0.6)',
+            gap: '4px',
+            marginBottom: '18px',
             padding: '0 8px',
           }}
         >
-          <span>🤍</span>
-          <span style={{ fontFamily: 'var(--font-body)', fontWeight: '500' }}>To someone truly exceptional who holds a special place in my heart.</span>
-          <span>🤍</span>
+          <div
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '6px',
+              fontSize: '0.9rem',
+              color: '#38bdf8',
+              letterSpacing: '0.8px',
+              fontWeight: '700',
+              textShadow: '0 0 10px rgba(0, 210, 255, 0.7)',
+            }}
+          >
+            <span>✨</span>
+            <span>Happy 29th Birthday, Sayang 🤍</span>
+            <span>✨</span>
+          </div>
+          <span style={{ fontSize: '0.78rem', color: '#e0f2fe', opacity: 0.9, fontStyle: 'italic' }}>
+            Untuk seseorang yang begitu berarti.
+          </span>
         </div>
 
-        {/* Title: Happy Birthday, My Dearest 🤍 Lucyna Majewska */}
+        {/* Title: Happy 29th Birthday, Sayang 🎂✨ Arfa 🤍 */}
         <div
           style={{
             fontFamily: 'var(--font-display)',
@@ -931,14 +1029,14 @@ export default function MainBirthdayPage() {
           <div
             ref={happyRef}
             style={{
-              fontSize: '2.8rem',
+              fontSize: '2.5rem',
               fontWeight: '600',
               color: '#ffffff',
               letterSpacing: '0.5px',
               textShadow: '0 0 20px rgba(255, 255, 255, 0.6)',
             }}
           >
-            Happy Birthday,
+            Happy 29th Birthday,
           </div>
           <div
             ref={birthdayRef}
@@ -954,7 +1052,7 @@ export default function MainBirthdayPage() {
               letterSpacing: '0.5px',
             }}
           >
-            Moje Kochanie ❤️
+            Sayang 🎂✨
           </div>
           <div
             ref={agaaRef}
@@ -966,15 +1064,15 @@ export default function MainBirthdayPage() {
               textShadow: '0 0 20px rgba(255, 255, 255, 0.6)',
             }}
           >
-            Lucyna Majewska
+            Arfa 🤍
           </div>
         </div>
 
         {/* Typewriter Romantic Writing Text Animation */}
         <div
           style={{
-            minHeight: '28px',
-            marginBottom: '20px',
+            minHeight: '44px',
+            marginBottom: '16px',
             padding: '0 12px',
           }}
         >
@@ -984,8 +1082,9 @@ export default function MainBirthdayPage() {
               fontStyle: 'italic',
               color: '#e0f2fe',
               fontFamily: 'var(--font-display)',
-              letterSpacing: '0.5px',
+              letterSpacing: '0.3px',
               textShadow: '0 0 10px rgba(0, 210, 255, 0.8)',
+              lineHeight: '1.5',
             }}
           >
             {typedText}
@@ -1008,28 +1107,47 @@ export default function MainBirthdayPage() {
         {/* Thin Horizontal Divider */}
         <div
           style={{
-            width: '140px',
+            width: '160px',
             height: '1.5px',
             background: 'linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.8), transparent)',
-            marginBottom: '22px',
+            marginBottom: '18px',
             boxShadow: '0 0 10px rgba(0, 210, 255, 0.5)',
           }}
         />
 
-        {/* Subtitle Date */}
+        {/* Subtitle Date & Wish */}
         <div
           ref={dateRef}
           style={{
-            fontSize: '0.78rem',
-            letterSpacing: '3.5px',
-            color: 'rgba(224, 242, 254, 0.85)',
-            fontWeight: '600',
-            textTransform: 'uppercase',
-            textShadow: '0 0 8px rgba(0, 210, 255, 0.4)',
+            textAlign: 'center',
             marginBottom: '28px',
+            padding: '0 16px',
           }}
         >
-          WISHING YOU THE HAPPIEST BIRTHDAY 🤍
+          <div
+            style={{
+              fontSize: '0.82rem',
+              letterSpacing: '2.5px',
+              color: '#38bdf8',
+              fontWeight: '700',
+              textTransform: 'uppercase',
+              textShadow: '0 0 8px rgba(0, 210, 255, 0.5)',
+              marginBottom: '8px',
+            }}
+          >
+            29 NOVEMBER 1997 — 29 NOVEMBER 2026
+          </div>
+          <p
+            style={{
+              fontSize: '0.84rem',
+              lineHeight: '1.6',
+              color: 'rgba(224, 242, 254, 0.85)',
+              maxWidth: '340px',
+              margin: '0 auto',
+            }}
+          >
+            Semoga halaman baru dalam hidupmu dipenuhi kesehatan, kebahagiaan, rezeki yang luas, ketenangan hati, dan banyak alasan untuk terus tersenyum.
+          </p>
         </div>
 
         {/* Scroll Down Bounce Arrow */}
@@ -1061,7 +1179,7 @@ export default function MainBirthdayPage() {
           A Digital Bouquet
         </h3>
         <p style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '14px' }}>
-          A heartfelt gift created just for you 🤍
+          Satu bunga untuk satu doa. 🤍
         </p>
 
         {/* Bouquet PNG Banner */}
@@ -1259,6 +1377,7 @@ export default function MainBirthdayPage() {
             borderRadius: '20px',
             boxShadow: `0 0 20px ${flowerCompliments[activeFlower].color}44`,
             transition: 'all 0.3s ease',
+            marginBottom: '16px',
           }}
         >
           <p
@@ -1270,6 +1389,39 @@ export default function MainBirthdayPage() {
             }}
           >
             "{flowerCompliments[activeFlower].text}"
+          </p>
+        </div>
+
+        {/* Bouquet Quote Card */}
+        <div
+          style={{
+            padding: '14px 16px',
+            background: 'rgba(255, 105, 180, 0.08)',
+            borderRadius: '18px',
+            border: '1px dashed rgba(255, 105, 180, 0.35)',
+            textAlign: 'center',
+          }}
+        >
+          <p
+            style={{
+              fontSize: '0.84rem',
+              lineHeight: '1.6',
+              color: '#ffd1dc',
+              fontStyle: 'italic',
+              margin: '0 0 6px 0',
+            }}
+          >
+            "Kalau satu bunga bisa mewakili satu doa, aku ingin memberikan seluruh taman untukmu. Karena rasanya satu bunga saja tidak cukup untuk mewakili semua harapan baik yang ingin aku titipkan untuk hidupmu."
+          </p>
+          <p
+            style={{
+              fontSize: '0.82rem',
+              color: '#ff9ed8',
+              fontWeight: '600',
+              margin: 0,
+            }}
+          >
+            Happy 29th Birthday, Sayang. 🤍
           </p>
         </div>
       </div>
@@ -1614,7 +1766,7 @@ export default function MainBirthdayPage() {
                 zIndex: 5,
               }}
             >
-              📜 A SPECIAL NOTE FOR LUCYNA MAJEWSKA 💙
+              📜 A SPECIAL NOTE FOR ARFA 💙
             </div>
 
             <p style={{ marginTop: '4px', fontFamily: 'var(--font-body)' }}>
@@ -1744,12 +1896,12 @@ export default function MainBirthdayPage() {
               boxShadow: '0 0 40px var(--neon-pink)',
             }}
           >
-            <div style={{ fontSize: '3rem', marginBottom: '10px' }}>💖</div>
+            <div style={{ fontSize: '3rem', marginBottom: '10px' }}>🎂✨</div>
             <h3 className="neon-text" style={{ fontFamily: 'var(--font-display)', fontSize: '1.5rem', marginBottom: '8px' }}>
-              Happy Birthday, Lucyna!
+              Happy 29th Birthday, Arfa! 🤍
             </h3>
-            <p style={{ fontSize: '0.9rem', color: '#e0f2fe', marginBottom: '20px' }}>
-              Wishing the wonderful Lucyna Majewska a magical year ahead 💗
+            <p style={{ fontSize: '0.88rem', lineHeight: '1.6', color: '#e0f2fe', marginBottom: '20px' }}>
+              Semoga tahun ke-29 ini membawa limpahan berkah, kesehatan, kebahagiaan, dan kemudahan dalam setiap langkahmu ✨
             </p>
 
             <button

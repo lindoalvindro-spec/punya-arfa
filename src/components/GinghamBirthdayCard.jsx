@@ -164,7 +164,7 @@ export default function GinghamBirthdayCard() {
           Interactive Gift Card 🎁
         </h3>
         <p style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
-          Tap the card to open Lucyna's birthday surprise ✨
+          Tap the card to open Arfa's birthday surprise ✨
         </p>
       </div>
 
@@ -205,7 +205,7 @@ export default function GinghamBirthdayCard() {
               borderRadius: '16px',
               background: 'linear-gradient(135deg, #fff0f3 0%, #fff 50%, #ffe6ea 100%)',
               color: '#800016',
-              padding: '20px 18px',
+              padding: '16px 16px',
               display: 'flex',
               flexDirection: 'column',
               justifyContent: 'space-between',
@@ -221,19 +221,19 @@ export default function GinghamBirthdayCard() {
 
             {/* Inner Content */}
             <div ref={innerContentRef} style={{ opacity: 0, position: 'relative', zIndex: 2 }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
-                <Sparkles size={18} color="#b4001e" />
-                <span style={{ fontSize: '0.82rem', fontWeight: '700', letterSpacing: '1px', color: '#b4001e' }}>
-                  A SPECIAL MESSAGE FOR LUCYNA MAJEWSKA
+              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '6px' }}>
+                <Sparkles size={16} color="#b4001e" />
+                <span style={{ fontSize: '0.78rem', fontWeight: '700', letterSpacing: '0.8px', color: '#b4001e' }}>
+                  A SPECIAL MESSAGE FOR ARFA 💌
                 </span>
               </div>
 
-              <h4 style={{ fontFamily: 'var(--font-display)', fontSize: '1.25rem', color: '#73000b', marginBottom: '8px' }}>
-                Happy Birthday, Moje Kochanie! 🎂✨
+              <h4 style={{ fontFamily: 'var(--font-display)', fontSize: '1.15rem', color: '#73000b', marginBottom: '6px' }}>
+                Selamat Ulang Tahun ke-29, Sayang! 🎂✨
               </h4>
 
-              <p style={{ fontSize: '0.85rem', lineHeight: '1.55', color: '#590008', fontWeight: '500' }}>
-                You bring so much light, elegance, and warmth into my world. Wishing you a year filled with boundless happiness, radiant health, and the fulfillment of your greatest dreams! 💕
+              <p style={{ fontSize: '0.78rem', lineHeight: '1.45', color: '#590008', fontWeight: '500' }}>
+                Semoga kamu semakin kuat menghadapi apa pun yang datang, semakin bijaksana, dan semakin dekat dengan semua impianmu. Terima kasih untuk cinta, waktu, dan setiap cerita berhargamu. Semoga kehidupan selalu mempertemukanmu dengan hal-hal baik. 🤍✨
               </p>
             </div>
 
@@ -331,8 +331,8 @@ export default function GinghamBirthdayCard() {
                 }}
               >
                 <img
-                  src="/lucyna 1.jpeg"
-                  alt="Lucyna Majewska"
+                  src="/arfa 1.jpeg"
+                  alt="Arfa"
                   style={{
                     width: '100%',
                     height: '100%',
