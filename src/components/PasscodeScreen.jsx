@@ -311,7 +311,7 @@ export default function PasscodeScreen({ onUnlock }) {
               marginTop: '4px',
             }}
           >
-            Clue: 061195 ❤️
+            Clue: tanggal lahirku ❤️
           </p>
         </div>
 
